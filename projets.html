@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Projets – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html" class="active">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+<div class="page-head"> <!-- ترويسة الصفحة -->
+<p class="kicker">RÉALISATIONS EN CLASSE</p><h1>Projets pédagogiques</h1><p class="sub">Des activités Scratch et Arduino, avec leurs objectifs et les compétences visées.</p>
+</div>
+  <h2>Scratch</h2>
+  <div class="grid three">
+    <div class="card proj"><img src="images/projet-scratch.jpg" alt="Le poussin sauteur" data-zoom><span class="tag orange">Événements · Boucles</span><h3>Le poussin sauteur</h3><p>Le poussin saute à l'appui sur la touche espace ; score et sons.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Mouvement · Boucles</span><h3>Le Chat Danseur</h3><p>Animation interactive avec mouvements et boucles.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Score · Variables</span><h3>Attrape les Fruits</h3><p>Jeu avec score et variables.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Questions · Conditions</span><h3>Quiz des Animaux</h3><p>Quiz interactif avec questions et conditions.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Logique · Déplacement</span><h3>Labyrinthe</h3><p>Jeu de déplacement et de logique.</p></div>
+  </div>
+  <h2>Arduino</h2>
+  <div class="grid two">
+    <div class="card proj"><img src="images/projet-arduino.jpg" alt="Alarme anti-intrusion (Tinkercad)" data-zoom><span class="tag orange">Capteur PIR · LED · Buzzer</span><h3>Alarme anti-intrusion (Tinkercad)</h3><p>Un capteur de mouvement active une LED et un buzzer. Niveau : 3e année collège.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Circuit LED</span><h3>Feu tricolore</h3><p>Montage de trois LED et code simplifié pour les faire changer de couleur.</p></div>
+    <div class="card proj"><div class="thumb">Capture du projet</div> <!-- مكان فارغ لوضع لقطة شاشة لاحقًا --><span class="tag orange">Capteur + LED</span><h3>Lampe automatique</h3><p>Une LED qui s'allume selon la lumière détectée par un capteur.</p></div>
+  </div>
+  <h2>Contenus en ligne</h2>
+  <div class="grid two">
+    <div class="card proj"><img src="images/youtube.jpg" alt="NetworkEasy" data-zoom><span class="tag orange">YouTube</span><h3>NetworkEasy</h3><p>Réseaux, langage C et composants d'un ordinateur.</p></div>
+    <div class="card proj"><img src="images/facebook.jpg" alt="Soutien scolaire" data-zoom><span class="tag orange">Facebook</span><h3>Soutien scolaire</h3><p>Mathématiques et physique pour le collège, en arabe.</p></div>
+  </div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

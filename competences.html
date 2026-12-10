@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Compétences – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html" class="active">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+<div class="page-head"> <!-- ترويسة الصفحة -->
+<p class="kicker">SAVOIR-FAIRE</p><h1>Compétences techniques</h1><p class="sub">Cinq domaines complémentaires, du réseau à la robotique, pour des activités concrètes en classe.</p>
+</div>
+  <div class="grid two">
+    <div class="card top c1"><h3>Réseaux</h3><span class="tag">Cisco</span><span class="tag">Switching</span><span class="tag">Routing</span><span class="tag">TCP/IP</span></div> <!-- بطاقة بحد علوي ملوّن (الكلاس c1) -->
+    <div class="card top c2"><h3>Développement web</h3><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div> <!-- بطاقة بحد علوي ملوّن (الكلاس c2) -->
+    <div class="card top c3"><h3>Programmation visuelle</h3><span class="tag">Scratch</span><span class="tag">Scratch Junior</span></div> <!-- بطاقة بحد علوي ملوّن (الكلاس c3) -->
+    <div class="card top c4"><h3>Robotique</h3><span class="tag">Arduino</span><span class="tag">LEDs</span><span class="tag">Capteurs</span></div> <!-- بطاقة بحد علوي ملوّن (الكلاس c4) -->
+    <div class="card top c5 wide"><h3>Langages et programmation</h3><span class="tag">Python</span><span class="tag">C</span><span class="tag">MIT App Inventor</span></div> <!-- بطاقة بحد علوي ملوّن (الكلاس c5 wide) -->
+  </div>
+  <p><a class="btn" href="reseaux.html">Domaine réseaux</a> <a class="btn ghost dark" href="architecture.html">Architecture d'un ordinateur</a></p> <!-- روابط إلى صفحتي الشبكات والعتاد -->
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

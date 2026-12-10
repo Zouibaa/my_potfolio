@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>À propos – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html" class="active">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+  <div class="grid two center"> <!-- عمودان: نص + بطاقة اقتباس -->
+    <div>
+      <p class="kicker">À PROPOS DE MOI</p><h1>Passionné par l'éducation numérique et la transmission du savoir.</h1>
+      <p>Je suis Mohammed Zouibaa, technicien spécialisé en réseaux informatiques. Mon expérience en formation et en accompagnement pédagogique me donne envie d'aider les élèves à développer leur créativité, leur logique et leurs compétences numériques.</p>
+      <p>Je conçois des activités ludiques et innovantes, adaptées à l'âge de chaque élève.</p>
+    </div>
+    <div class="photo quote">« L'enfant apprend mieux lorsqu'il devient acteur de son apprentissage. »</div> <!-- بطاقة الاقتباس -->
+  </div>
+  <h2>Ma mission : former une nouvelle génération capable de</h2>
+  <div class="grid two">
+    <div class="card"><ul class="check"> <!-- قائمة بعلامات ✓ من CSS -->
+      <li>Utiliser les outils numériques</li><li>Développer leur pensée logique</li><li>Programmer avec Scratch</li><li>Découvrir la robotique</li><li>Adopter une citoyenneté numérique responsable</li></ul></div>
+    <div class="card"><h3>Ma méthode</h3>
+      <p><span class="tag">Approche par compétences</span><span class="tag">Apprentissage par projet</span><span class="tag">Classe participative</span><span class="tag">Pédagogie active</span><span class="tag">Différenciation pédagogique</span></p>
+      <p>Apprendre par l'expérimentation, le jeu, la création et la collaboration.</p></div>
+  </div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

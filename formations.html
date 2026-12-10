@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Formations – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html" class="active">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+<div class="page-head"> <!-- ترويسة الصفحة -->
+<p class="kicker">PARCOURS</p><h1>Formations et certifications</h1><p class="sub">Des diplômes en réseaux et systèmes, et des certifications reconnues en administration, bureautique et pédagogie.</p>
+</div>
+<div class="timeline"> <!-- الخط الزمني: خط عمودي ونقاط من CSS -->
+  <div class="item"><div class="card"><span class="tag orange">Diplôme</span><h3>Technicien Spécialisé en Réseaux Informatiques (TSRI)</h3><p>OFPPT – ISTA Sala Al Jadida · 01/12/2015</p><img src="images/diplome-tsri.jpg" alt="Diplôme TSRI" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Pédagogie</span><h3>Formation du Professeur d'Informatique (180 h)</h3><p>International Digital Academy (IDA) · 2025</p><img src="images/ida-attestation.jpg" alt="Attestation IDA" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>Microsoft MCSA : Windows Server 2016</h3><p>Administration et configuration d'un serveur Windows · 13/09/2019</p><img src="images/mcsa-2016.jpg" alt="MCSA" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>Microsoft Certified Professional (MCP)</h3><p>Microsoft · 19/05/2015</p><img src="images/mcp.jpg" alt="MCP" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>Networking Basics</h3><p>Cisco Networking Academy · 23/04/2025</p><img src="images/cisco-networking.jpg" alt="Networking Basics" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy · 27/04/2025</p><img src="images/cisco-cyber.jpg" alt="Cybersecurity" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>Responsive Web Design</h3><p>freeCodeCamp · 25/04/2025</p><img src="images/fcc-web.jpg" alt="Responsive Web Design" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+  <div class="item"><div class="card"><span class="tag orange">Certification</span><h3>JavaScript Algorithms and Data Structures</h3><p>freeCodeCamp · 29/04/2025</p><img src="images/fcc-js.jpg" alt="JavaScript" data-zoom></div></div> <!-- عنصر خط زمني: بطاقة + صورة الشهادة -->
+</div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

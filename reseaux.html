@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Administration réseaux – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+<div class="page-head"> <!-- ترويسة الصفحة -->
+<p class="kicker">DOMAINE D'EXPERTISE</p><h1>Administration réseaux</h1><p class="sub">Configurer, relier et superviser des réseaux fiables, de l'adresse IP du poste au serveur.</p>
+</div>
+  <div class="grid two">
+    <div class="card"><span class="num">01</span><h3>Adressage IP et sous-réseaux</h3><p>Plan d'adressage IPv4, masques et découpage en sous-réseaux.</p></div> <!-- بطاقة مرقّمة -->
+    <div class="card"><span class="num">02</span><h3>Commutation et VLAN</h3><p>Segmentation du réseau local, liaisons trunk entre switchs.</p></div> <!-- بطاقة مرقّمة -->
+    <div class="card"><span class="num">03</span><h3>Routage</h3><p>Routes statiques et protocoles de routage pour relier les réseaux entre eux.</p></div> <!-- بطاقة مرقّمة -->
+    <div class="card"><span class="num">04</span><h3>Services réseau</h3><p>DHCP pour l'attribution des adresses, DNS pour la résolution des noms.</p></div> <!-- بطاقة مرقّمة -->
+    <div class="card"><span class="num">05</span><h3>Serveur et annuaire</h3><p>Windows Server : comptes utilisateurs et Active Directory.</p></div> <!-- بطاقة مرقّمة -->
+    <div class="card"><span class="num">06</span><h3>Supervision et sécurité</h3><p>Gestion des accès, sauvegardes et diagnostic des pannes.</p></div> <!-- بطاقة مرقّمة -->
+  </div>
+  <div class="banner"><div><small>CERTIFICATIONS LIÉES</small><br><b>Cisco Networking Academy · Microsoft MCSA Server 2016</b></div><a class="btn" href="formations.html">Voir mes formations</a></div> <!-- شريط داكن في الأسفل -->
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Accueil – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html" class="active">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="hero"> <!-- القسم الداكن: نص + بطاقة -->
+  <div>
+    <p class="kicker light">ENSEIGNANT D'INFORMATIQUE PRIMAIRE</p> <!-- السطر الصغير -->
+    <h1>Éveiller la logique et la créativité des élèves par le numérique.</h1> <!-- العنوان الرئيسي -->
+    <p>Technicien spécialisé en réseaux informatiques, je transforme la programmation, la robotique et la citoyenneté numérique en activités concrètes et ludiques pour les élèves.</p>
+    <a class="btn" href="projets.html">Voir mes projets</a> <!-- زر يفتح صفحة المشاريع -->
+    <a class="btn ghost" href="contact.html">Me contacter</a> <!-- زر يفتح صفحة التواصل -->
+  </div>
+  <div class="photo"> <!-- بطاقة الصورة؛ لوضع صورتك استبدلها بـ <img src="images/ma-photo.jpg"> -->
+    <span class="tag dark">Cisco Networking Academy</span><span class="tag dark">MCSA Server 2016</span><span class="tag dark">Scratch</span><span class="tag dark">Arduino</span> <!-- وسوم الشهادات -->
+  </div>
+</section>
+<section class="wrap"> <!-- قسم «ما أقدمه» -->
+  <p class="kicker">CE QUE J'APPORTE</p><h2>Trois domaines au service des élèves</h2>
+  <div class="grid two"> <!-- شبكة عمودين -->
+    <div class="card"><h3>Réseaux et numérique</h3><p>Initiation à l'ordinateur, à la bureautique, à Internet et à la sécurité des données.</p></div>
+    <div class="card"><h3>Pensée logique</h3><p>Programmation visuelle avec Scratch : boucles, variables, conditions et projets interactifs.</p></div>
+    <div class="card wide"><h3>Robotique</h3><p>Circuits, LED et capteurs avec Arduino pour apprendre par l'expérimentation.</p></div> <!-- wide = تمتد على العمودين -->
+  </div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

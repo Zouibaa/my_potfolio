@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Contact – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+  <div class="grid two center">
+    <div>
+      <p class="kicker">CONTACT</p><h1>Travaillons ensemble.</h1>
+      <p>Une question sur mon parcours, une candidature ou un projet pédagogique ? Écrivez-moi.</p>
+      <h3>Suivez mes publications</h3>
+      <a class="card link" href="https://www.youtube.com/@NetworkFacile">YouTube <b>Chaîne &rarr;</b></a> <!-- ضع رابط قناتك بدل # -->
+      <a class="card link" href="https://www.facebook.com/profile.php?id=61580074271752">Facebook <b>Page &rarr;</b></a> <!-- ضع رابط صفحتك بدل # -->
+    </div>
+    <form id="contactForm" class="card"> <!-- النموذج؛ تعالجه JS -->
+      <label>Nom <input id="nom" placeholder="Votre nom" required></label> <!-- required: لا يُقبل فارغًا -->
+      <label>E-mail <input id="email" type="email" placeholder="vous@exemple.com" required></label>
+      <label>Message <textarea id="msg" rows="4" placeholder="Votre message" required></textarea></label>
+      <button class="btn" type="submit">Envoyer le message</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>

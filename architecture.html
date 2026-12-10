@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- تعريف المستند على أنه HTML5 -->
+<html lang="fr">
+<!-- لغة المحتوى فرنسية -->
+<head>
+<meta charset="UTF-8"> <!-- ترميز الحروف لعرض é è à بشكل صحيح -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- ليتكيّف الموقع مع الهاتف -->
+<title>Architecture d'un ordinateur – Mohammed Zouibaa</title> <!-- عنوان التبويب في المتصفح -->
+<link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق المشترك بين كل الصفحات -->
+</head>
+<body> <!-- بداية المحتوى المرئي -->
+<header class="topbar"> <!-- الشريط العلوي الثابت (نفسه في كل الصفحات) -->
+  <a class="logo" href="index.html"><span>MZ</span> Mohammed Zouibaa</a> <!-- الشعار؛ يرجع إلى الصفحة الرئيسية -->
+  <button id="menuBtn" aria-label="Menu">&#9776;</button> <!-- زر ☰ يظهر في الهاتف فقط -->
+  <nav id="menu"> <!-- روابط التنقل؛ الرابط الذي عليه class=active هو صفحة الزائر الحالية -->
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main> <!-- محتوى الصفحة الخاص -->
+<section class="wrap">
+<div class="page-head"> <!-- ترويسة الصفحة -->
+<p class="kicker">FONDAMENTAUX</p><h1>Architecture d'un ordinateur</h1><p class="sub">Les composants principaux et la façon dont ils communiquent, expliqués simplement aux élèves.</p>
+</div>
+  <div class="card diagram"> <!-- المخطط: شبكة من 3 أعمدة -->
+    <h3>Schéma de principe</h3>
+    <div class="grid three">
+      <div class="box navy"><b>Processeur (CPU)</b><br>Exécute les instructions. Unité de contrôle, unité arithmétique et registres.</div>
+      <div class="box teal"><b>Mémoire vive (RAM)</b><br>Stocke les données et programmes en cours d'utilisation. Effacée à l'arrêt.</div>
+      <div class="box blue"><b>Stockage</b><br>Disque dur ou SSD. Conserve les fichiers même éteint.</div>
+    </div>
+    <div class="bus">Bus système : données, adresses et commandes circulent ici</div> <!-- الشريط البرتقالي = الناقل -->
+    <div class="grid three">
+      <div class="box sand"><b>Périphériques d'entrée</b><br>Clavier, souris, scanner, capteurs.</div>
+      <div class="box sand"><b>Périphériques de sortie</b><br>Écran, imprimante, haut-parleurs.</div>
+      <div class="box outline"><b>Carte mère</b><br>Relie tous ces composants entre eux.</div>
+    </div>
+  </div>
+  <div class="grid two">
+    <div class="card top c5"><h3>L'idée clé</h3><p>Les données et les instructions passent par le même bus. Le processeur lit une instruction, puis agit sur les données stockées en mémoire.</p></div>
+    <div class="card"><h3>Pour la classe</h3><p>Démonstration avec un ordinateur ouvert, ou une comparaison avec une cuisine : le chef (CPU), le plan de travail (RAM) et le garde-manger (stockage).</p></div>
+  </div>
+</section>
+</main>
+<footer> <!-- التذييل المشترك -->
+  <span>&copy; <span id="year"></span> Mohammed Zouibaa</span> <!-- السنة تكتبها JS تلقائيًا -->
+  <span>Technicien spécialisé en réseaux informatiques &middot; Enseignant d'informatique</span>
+</footer>
+<div id="lightbox"><img alt=""></div> <!-- نافذة تكبير الصور (مخفية حتى النقر على صورة) -->
+<script src="script.js"></script> <!-- ملف JavaScript المشترك في آخر الصفحة -->
+</body>
+</html>
